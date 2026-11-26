@@ -1,164 +1,154 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:2CB67D,100:00C2FF&height=220&section=header&text=Full-Stack%20GenAI&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Where%20React%20meets%20FastAPI%20meets%20Intelligence&descAlignY=58&descSize=20" alt="Full-Stack GenAI banner" width="100%"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2CB67D&center=true&vCenter=true&width=640&lines=Ask+anything.+Get+AI-powered+answers.;React+%E2%9A%9B%EF%B8%8F+%2B+FastAPI+%E2%9A%A1+%2B+Supabase+%F0%9F%90%98;One+stack.+Infinite+possibilities.+%F0%9F%9A%80" alt="Typing animation" />
-</a>
+<img src="assets/hero.svg" alt="Full-Stack GenAI" width="100%"/>
 
 <br/>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![OpenAI](https://img.shields.io/badge/LLM-Powered-7F5AF0?style=for-the-badge&logo=openai&logoColor=white)
+### 🌈 Build an AI-powered web app, from click to completion
 
-![Status](https://img.shields.io/badge/status-in%20development-2CB67D?style=flat-square)
-![PRs Welcome](https://img.shields.io/badge/PRs-welcome-00C2FF?style=flat-square)
-![License](https://img.shields.io/badge/license-educational-7F5AF0?style=flat-square)
+**[✨ Features](#-features)** &nbsp;•&nbsp; **[🎬 How it flows](#-how-it-flows)** &nbsp;•&nbsp; **[🚀 Launch it](#-launch-it)** &nbsp;•&nbsp; **[🗺️ Roadmap](#️-roadmap)** &nbsp;•&nbsp; **[💜 Credits](#-credits)**
 
-**A modern, modular, AI-powered web platform, from click to completion.**
-
-[✨ Features](#-features) · [🏗️ Architecture](#️-architecture) · [⚡ Quick Start](#-quick-start) · [🔮 Roadmap](#-roadmap) · [🙏 Credits](#-credits)
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 </div>
 
----
+## 🎯 The Idea
 
-## 🌌 The Idea
+Most GenAI demos live and die in a notebook. This one is a **complete, running stack**: a lively React UI, a fast Python API, a real Postgres database, and a real LLM, all wired together cleanly enough to grow into a product.
 
-Most GenAI demos stop at a notebook. This one doesn't.
+> 💡 **Swap the prompt. Change the model. Add your own feature.** The plumbing is already done.
 
-This project shows how to wire a **real frontend**, a **real backend**, a **real database**, and a **real LLM** into one clean, scalable application: the kind you can actually grow into a product.
-
-> 💡 **Think of it as a launchpad.** Swap the prompt, change the model, add your own features. The foundation is already built.
-
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## ✨ Features
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" align="center" valign="top">
 
-### 🎨 Reactive Frontend
-Fast, component-based UI built with **React** and a dedicated services layer for clean API calls.
+### 🩵
+**Reactive Frontend**
 
-### ⚡ Blazing Backend
-**FastAPI** delivers async performance, automatic validation, and free interactive docs.
+Component-based **React** UI with a clean services layer for API calls.
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" align="center" valign="top">
 
-### 🧠 GenAI Brain
-LLM-powered workflows plugged straight into the backend, ready for chat, summarisation, or your own idea.
+### 💚
+**Blazing Backend**
 
-### 🐘 Managed Postgres
-**Supabase** gives you a production-grade PostgreSQL database with zero server headaches.
+**FastAPI**: async, typed, with free interactive docs.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 💗
+**GenAI Brain**
+
+LLM workflows plugged straight into backend logic.
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center">
+<td width="33%" align="center" valign="top">
 
-### 🧩 Modular by Design
-Frontend, backend, and database each own their responsibility, so you can scale or swap any layer without breaking the rest.
+### 💛
+**Managed Postgres**
+
+**Supabase** gives production-grade PostgreSQL with zero server upkeep.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🧡
+**Clean REST APIs**
+
+One simple, universal contract between every layer.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 💜
+**Modular Design**
+
+Swap any layer without breaking the rest.
 
 </td>
 </tr>
 </table>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🛠️ Tech Stack
+## 🎬 How It Flows
 
-| Layer | Technology | Why it's here |
-|:------|:-----------|:--------------|
-| 🎨 **Frontend** | React.js, JavaScript | Component-driven, snappy UI |
-| ⚙️ **Backend** | Python, FastAPI | Async, typed, auto-documented |
-| 🗄️ **Database** | Supabase (PostgreSQL) | Hosted, relational, developer-friendly |
-| 🤖 **AI** | Generative AI / LLM | The intelligence layer |
-| 🔌 **API** | REST | Simple, universal communication |
-| 🌱 **Version Control** | Git, GitHub | Collaboration and history |
+<div align="center">
+<img src="assets/flow.svg" alt="Animated architecture: User to React to FastAPI to Supabase and LLM" width="100%"/>
+</div>
 
----
+<br/>
 
-## 🏗️ Architecture
+| Step | What happens |
+|:----:|:-------------|
+| 🩷 **1** | User interacts with the React frontend |
+| 🩵 **2** | Frontend sends HTTP requests to FastAPI |
+| 💚 **3** | FastAPI runs the application logic |
+| 💛 **4** | Supabase handles database operations |
+| 🧡 **5** | The configured LLM processes AI requests |
+| 💜 **6** | Backend returns a structured response |
+| 🌟 **7** | React renders the result |
 
-```mermaid
-flowchart TD
-    U([👤 User]) --> F[🎨 React Frontend]
-    F -- HTTP / REST --> B[⚡ FastAPI Backend]
-    B --> D[(🐘 Supabase<br/>PostgreSQL)]
-    B --> L{{🧠 GenAI / LLM}}
-    D --> R[📦 API Response]
-    L --> R
-    R --> F
-    F --> U
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-    style U fill:#7F5AF0,color:#fff,stroke:none
-    style F fill:#61DAFB,color:#000,stroke:none
-    style B fill:#009688,color:#fff,stroke:none
-    style D fill:#3ECF8E,color:#000,stroke:none
-    style L fill:#FF8906,color:#000,stroke:none
-    style R fill:#2CB67D,color:#fff,stroke:none
-```
+## 🧰 Tech Stack
 
-### 🔄 The Journey of a Request
+| | Layer | Technologies |
+|:-:|:------|:-------------|
+| 🩵 | **Frontend** | React.js, JavaScript |
+| 💚 | **Backend** | Python, FastAPI |
+| 💛 | **Database** | Supabase (PostgreSQL) |
+| 🧡 | **AI** | Generative AI / LLM integration |
+| 💗 | **API** | REST |
+| 🤍 | **Version Control** | Git, GitHub |
 
-```text
- 1️⃣  User interacts with the React UI
- 2️⃣  Frontend fires an HTTP request at FastAPI
- 3️⃣  FastAPI runs the application logic
- 4️⃣  Supabase handles data reads and writes
- 5️⃣  The LLM processes any AI-powered request
- 6️⃣  Backend returns a clean, structured response
- 7️⃣  React renders the result ✨
-```
-
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📂 Project Structure
 
 ```text
 fullstack-genai/
-│
 ├── 🎨 frontend/
 │   ├── src/
-│   │   ├── components/     # Reusable UI building blocks
-│   │   ├── pages/          # Route-level views
-│   │   ├── services/       # API calls to the backend
-│   │   └── App.jsx         # App entry point
+│   │   ├── components/    # reusable UI blocks
+│   │   ├── pages/         # route-level views
+│   │   ├── services/      # calls to the backend
+│   │   └── App.jsx        # entry point
 │   ├── package.json
 │   └── .env
-│
 ├── ⚙️ backend/
-│   ├── main.py             # FastAPI app and routes
+│   ├── main.py            # app + routes
 │   ├── requirements.txt
 │   └── .env
-│
-├── 📘 README.md
-└── 🚫 .gitignore
+├── 🖼️ assets/             # animated SVGs used in this README
+├── README.md
+└── .gitignore
 ```
 
-> 📝 This is a suggested structure. Adjust it to match your repository.
+> 📝 Suggested structure. Adjust to match your repo.
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## ⚡ Quick Start
+## 🚀 Launch It
 
-> **Prerequisites:** Python 3.9+, Node.js 18+, a [Supabase](https://supabase.com) project, and an LLM API key.
+> **You'll need:** Python 3.9+ · Node 18+ · a [Supabase](https://supabase.com) project · an LLM API key
 
-### 1️⃣ Clone the repo
+### 1️⃣ Clone
 
 ```bash
 git clone <YOUR_REPOSITORY_URL>
 cd fullstack-genai
 ```
 
-### 2️⃣ Launch the backend 🐍
+### 2️⃣ Start the backend 🐍
 
 ```bash
 cd backend
@@ -166,7 +156,7 @@ python -m venv venv
 ```
 
 <details>
-<summary><b>🪟 Windows</b></summary>
+<summary>🪟 Activate on Windows</summary>
 
 ```bash
 venv\Scripts\activate
@@ -174,7 +164,7 @@ venv\Scripts\activate
 </details>
 
 <details>
-<summary><b>🍎 macOS / 🐧 Linux</b></summary>
+<summary>🍎🐧 Activate on macOS / Linux</summary>
 
 ```bash
 source venv/bin/activate
@@ -186,14 +176,14 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
-| 🔗 Service | URL |
-|:-----------|:----|
-| Backend API | http://localhost:8000 |
-| Interactive Docs (Swagger) | http://localhost:8000/docs |
+| 🔗 | URL |
+|:--|:----|
+| **API** | http://localhost:8000 |
+| **Interactive docs** | http://localhost:8000/docs |
 
-### 3️⃣ Launch the frontend ⚛️
+### 3️⃣ Start the frontend ⚛️
 
-Open a **second terminal**:
+In a **new terminal**:
 
 ```bash
 cd frontend
@@ -201,11 +191,11 @@ npm install
 npm run dev
 ```
 
-Then open the local URL shown in your terminal. 🎉
+Open the local URL it prints. 🎉
 
-### 4️⃣ Configure your secrets 🔐
+### 4️⃣ Add your secrets 🔐
 
-Create a `.env` file in `backend/`:
+Create `backend/.env`:
 
 ```env
 SUPABASE_URL=your_supabase_url
@@ -213,25 +203,24 @@ SUPABASE_KEY=your_supabase_key
 LLM_API_KEY=your_llm_api_key
 ```
 
-> ⚠️ **Never commit your `.env` file.** Keep API keys and secrets out of version control.
+> ⚠️ **Never commit `.env`.** Keep API keys and secrets out of version control.
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🧠 What I Explored
+## 🧠 What This Project Explores
 
 <div align="center">
 
-| | | |
+| 🌐 Full-stack development | 🚀 FastAPI REST APIs | ⚛️ React architecture |
 |:---:|:---:|:---:|
-| 🌐 **Full-stack development** | 🚀 **FastAPI REST APIs** | ⚛️ **React architecture** |
-| 🐘 **PostgreSQL integration** | 🤖 **GenAI app development** | 🔌 **Frontend ↔ Backend flow** |
-| 🔐 **Environment config** | 🧩 **Modular design** | 📈 **Scalable structure** |
+| **🐘 PostgreSQL integration** | **🤖 GenAI app development** | **🔌 Frontend ↔ Backend flow** |
+| **🔐 Environment config** | **🧩 Modular design** | **📈 Scalable structure** |
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🔮 Roadmap
+## 🗺️ Roadmap
 
 - [ ] 🔑 User authentication and authorization
 - [ ] 🧠 Advanced AI-powered workflows
@@ -241,47 +230,24 @@ LLM_API_KEY=your_llm_api_key
 - [ ] 🧪 Automated testing and CI/CD
 - [ ] ☁️ Cloud deployment
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🤝 Contributing
+## 💜 Credits
 
-Ideas and improvements are welcome!
-
-1. 🍴 Fork the repo
-2. 🌿 Create a branch: `git checkout -b feature/amazing-idea`
-3. 💾 Commit your changes: `git commit -m "Add amazing idea"`
-4. 📤 Push: `git push origin feature/amazing-idea`
-5. 🎯 Open a Pull Request
-
----
-
-## 🙏 Credits
-
-This project is based on the tutorial:
-
-> 🎥 **[Build a Full-Stack GenAI Project in 4 Hours (FastAPI, React, Supabase)](https://youtu.be/qF5il_9IwME)**
-> by **Dave Ebbelaar**
-
-Huge thanks for the clear, practical walkthrough. 💜
-
----
+Based on the tutorial **[Build a Full-Stack GenAI Project in 4 Hours (FastAPI, React, Supabase)](https://youtu.be/qF5il_9IwME)** by **Dave Ebbelaar**. Thank you for the clear, practical walkthrough!
 
 ## 📄 License
 
-This project is intended for **educational and learning purposes**. Refer to the original tutorial and any associated repository for applicable licensing terms.
-
----
+Intended for **educational and learning purposes**. See the original tutorial and any associated repository for licensing terms.
 
 <div align="center">
 
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 ### 👩‍💻 Built by Bhargavi
 
-[![GitHub](https://img.shields.io/badge/GitHub-agarwalbhargavi-181717?style=for-the-badge&logo=github)](https://github.com/agarwalbhargavi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhargavi%20Agarwal-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/bhargavi-agarwal-345675270)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7F5AF0?style=for-the-badge&logo=vercel&logoColor=white)](https://bhargavi-portfolio-one.vercel.app)
+[GitHub](https://github.com/agarwalbhargavi) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/bhargavi-agarwal-345675270) &nbsp;·&nbsp; [Portfolio](https://bhargavi-portfolio-one.vercel.app)
 
-⭐ **If this helped you, drop a star. It keeps the project glowing!** ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,50:2CB67D,100:7F5AF0&height=120&section=footer" width="100%" alt="footer"/>
+⭐ **Star the repo if it helped you!** ⭐
 
 </div>
